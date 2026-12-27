@@ -9,7 +9,7 @@ async function seed() {
     `INSERT INTO users (name, email, password_hash)
      VALUES ($1, $2, $3)
      ON CONFLICT (email) DO NOTHING`,
-    ["Demo Agent", "your-new-agent@example.com", passwordHash]
+    ["Demo Agent", "agent@demo.com", passwordHash]
   );
 
   const customers = [
@@ -122,7 +122,7 @@ async function seed() {
     }
   }
 
-  console.log("Seed complete! Demo agent: your-new-agent@example.com / demo123");
+  console.log("Seed complete! Demo agent: agent@demo.com / demo123");
 }
 
 seed()

@@ -10,7 +10,7 @@ interface LoginViewProps {
 }
 
 export function LoginView({ onLogin, onOpenPortal }: LoginViewProps) {
-  const [email, setEmail] = useState("your-new-agent@example.com");
+  const [email, setEmail] = useState("agent@demo.com");
   const [password, setPassword] = useState("demo123");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
@@ -66,7 +66,7 @@ export function LoginView({ onLogin, onOpenPortal }: LoginViewProps) {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="w-full pl-9 pr-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
-                placeholder="your-new-agent@example.com"
+                placeholder="agent@demo.com"
               />
             </div>
           </div>
@@ -106,7 +106,7 @@ export function LoginView({ onLogin, onOpenPortal }: LoginViewProps) {
         <button
           type="button"
           disabled={loading}
-          onClick={() => void submitCredentials("your-new-agent@example.com", "demo123")}
+          onClick={() => void submitCredentials("agent@demo.com", "demo123")}
           className="mt-3 w-full py-2.5 px-4 border border-slate-300 hover:bg-slate-50 text-slate-700 text-sm font-medium rounded-lg transition cursor-pointer"
         >
           One-Click Demo Login
